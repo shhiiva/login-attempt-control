@@ -1,0 +1,15 @@
+2026-12-23T04:40:13 username=demo result=SUCCESS
+2026-12-23T04:40:13 username=demo result=FAILURE
+2026-12-23T04:40:13 username=demo result=FAILURE
+2026-12-23T04:40:14 username=demo result=SUCCESS
+2026-12-23T04:40:14 username=demo result=FAILURE
+2026-12-23T04:40:14 username=demo result=FAILURE
+2026-12-23T04:40:14 username=demo result=FAILURE
+2026-12-23T04:40:14 username=demo result=FAILURE
+2026-12-23T04:40:14 username=demo result=SUCCESS
+2026-12-23T04:40:14 username=unknown-user result=FAILURE
+2026-12-23T04:40:14 username=other result=FAILURE
+2026-12-23T04:40:15 username=other result=FAILURE
+2026-12-23T04:40:15 username=other result=FAILURE
+2026-12-23T04:40:15 username=other result=FAILURE
+2026-12-23T04:40:15 username=demo result=SUCCESS
